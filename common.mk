@@ -229,6 +229,12 @@ PRODUCT_PACKAGES += \
 # Reduce
 PRODUCT_DEXPREOPT_SPEED_APPS += SystemUI
 
+# SD-Card
+# Disable sdcardfs in vendor so Android 13 FUSE mounts cleanly
+PRODUCT_VENDOR_PROPERTIES += \
+    ro.sys.sdcardfs=false \
+    persist.sys.sdcardfs=false
+
 # Seccomp
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/seccomp/mediacodec.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/mediacodec.policy
