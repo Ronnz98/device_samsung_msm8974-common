@@ -1,7 +1,7 @@
 # Art
-dalvik.vm.dex2oat-cpu-set=0,1,2,3
-dalvik.vm.dex2oat-threads=4
-dalvik.vm.dex2oat-filter=speed
+dalvik.vm.dex2oat-cpu-set=0,1
+dalvik.vm.dex2oat-threads=2
+dalvik.vm.dex2oat-filter=speed-profile
 dalvik.vm.dex2oat-swap=false
 dalvik.vm.madvise-random=true
 dalvik.vm.systemuicompilerfilter=speed
@@ -60,8 +60,8 @@ ro.charger.enable_suspend=true
 
 # Dalvik heap
 dalvik.vm.heapstartsize=16m
-dalvik.vm.heapgrowthlimit=192m
-dalvik.vm.heapsize=512m
+dalvik.vm.heapgrowthlimit=128m
+dalvik.vm.heapsize=256m
 dalvik.vm.heaptargetutilization=0.75
 dalvik.vm.heapminfree=2m
 dalvik.vm.heapmaxfree=8m
@@ -107,7 +107,7 @@ debug.stagefright.ccodec=0
 # LMKD
 ro.lmk.critical_upgrade=false
 ro.lmk.kill_heaviest_task=true
-ro.lmk.use_psi=true
+ro.lmk.use_psi=false
 ro.lmk.use_minfree_levels=true
 ro.lmk.thrashing_limit_decay=50
 ro.lmk.upgrade_pressure=30
@@ -122,6 +122,9 @@ ro.nfc.port=I2C
 
 # Perf
 ro.vendor.extension_library=/vendor/lib/libqti-perfd-client.so
+
+# RAM
+ro.config.low_ram=true
 
 # RIL
 persist.rild.nitz_plmn=""
