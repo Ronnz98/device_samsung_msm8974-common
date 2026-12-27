@@ -149,10 +149,6 @@ ro.product.manufacturer=Google
 ro.soc.manufacturer=Qualcomm
 ro.soc.model=MSM8974
 
-# SD Card
-ro.sys.sdcardfs=false
-persist.sys.sdcardfs=false
-
 # System
 ro.vndk.version=current
 
